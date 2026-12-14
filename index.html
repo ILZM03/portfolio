@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ivan Lim — Portfolio</title>
-<meta name="description" content="Ivan Lim, Software Engineer (frontend & mobile). Projects: EduSync, Clinkies, Evercom, Eco Granite, AISmart Holidays.">
+<meta name="description" content="Ivan Lim, Software Engineer (frontend & mobile). Projects: EduSync, Clinkies, InfluenSync, CodeSync Client Portal, CodeSync Systems, Evercom, Eco Granite, AISmart Holidays, FootfallCam.">
 <style>
 @font-face{font-family:Inter;font-weight:400;src:url(fonts/Inter_400Regular.ttf)}
 @font-face{font-family:Inter;font-weight:600;src:url(fonts/Inter_600SemiBold.ttf)}
@@ -61,8 +61,16 @@ h2{font-size:clamp(30px,5vw,42px);font-weight:800;letter-spacing:-.025em;line-he
 .card{border:1px solid var(--line);border-radius:12px;padding:16px}
 .card h5{font-size:15px;margin-bottom:4px}
 .card p{font-size:14px;color:var(--ink2)}
+.status{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;padding:4px 11px;border-radius:99px}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px}
+.st-live{background:#E3F4EA;color:#1C6B3A}.st-tf{background:#E6EEFC;color:#1E4FA8}.st-wip{background:#FFF1DC;color:#8A5200}.st-hold{background:#F4E6E8;color:#8C151D}.st-int{background:#EEF0F3;color:#3D4452}
+table.rel{width:100%;border-collapse:collapse;margin-top:28px;font-size:15px}
+table.rel th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:2px solid var(--ink)}
+table.rel td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+@media print{header{padding-top:40px}section.p{padding:40px 0;break-inside:avoid}.btn{display:none}}
 footer{padding:48px 0;color:var(--mute);font-size:14px}
 @media (max-width:760px){
+  table.rel{font-size:13px}table.rel td,table.rel th{padding:10px 6px}
   .meta{grid-template-columns:1fr}
   .web .shots{grid-template-columns:1fr 110px}
   .app .shots{grid-template-columns:repeat(2,1fr)}
@@ -79,33 +87,38 @@ footer{padding:48px 0;color:var(--mute);font-size:14px}
     <div class="kicker">Project Portfolio · 2024 – 2026</div>
     <h1>Ivan Lim</h1>
     <div class="role">Software Engineer — Frontend &amp; Mobile</div>
-    <p class="intro">I build products end to end: client websites wired to an API-driven back office, a React Native social app with live video calling, and a school platform used by students, parents and teachers from one codebase.</p>
+    <p class="intro">I build products end to end: React Native apps with live chat and video calling, web platforms on React, Next.js and Supabase, client websites wired to an API-driven back office, and production systems at FootfallCam. Each project shows where it stands today, including apps still in TestFlight.</p>
     <div class="contact">
-      <a href="mailto:limzmivan@outlook.com">limzmivan@outlook.com</a>
+      <a href="mailto:ivanlimzm@outlook.com">ivanlimzm@outlook.com</a>
       <a href="https://github.com/ILZM03">github.com/ILZM03</a>
-      <a href="https://www.linkedin.com/in/ivan-lim-zhemin">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/ivan-lim-zhe-min">LinkedIn</a>
     </div>
     <a class="btn" href="Ivan-Lim-Portfolio.pdf">Download PDF portfolio</a>
     <nav class="index">
-      <a href="#edusync"><span class="n">01</span><span class="t">EduSync Mobile<small>School companion app · 3 user roles</small></span><span class="s">Expo · React Native · Spring Boot</span></a>
-      <a href="#clinkies"><span class="n">02</span><span class="t">Clinkies<small>Social connection app with calls &amp; meetups</small></span><span class="s">React Native · Agora · Laravel API</span></a>
-      <a href="#evercom"><span class="n">03</span><span class="t">Evercom Engineering<small>Electrical contractor website</small></span><span class="s">PHP · GSAP · Laravel API</span></a>
-      <a href="#ecogranite"><span class="n">04</span><span class="t">Eco Granite<small>Quarry waste management company site</small></span><span class="s">HTML/CSS/JS · PHP · MySQL</span></a>
-      <a href="#aismart"><span class="n">05</span><span class="t">AISmart Holidays<small>Travel agency site with package catalogue</small></span><span class="s">HTML/CSS/JS · Swiper · PHP</span></a>
+      <a href="#edusync"><span class="n">01</span><span class="t">EduSync Mobile<small>School companion app · 3 user roles</small></span><span class="s"><span class="pill st-hold">On hold</span></span></a>
+      <a href="#clinkies"><span class="n">02</span><span class="t">Clinkies<small>Social connection app with calls &amp; meetups</small></span><span class="s"><span class="pill st-tf">TestFlight</span></span></a>
+      <a href="#influensync"><span class="n">03</span><span class="t">InfluenSync<small>Scheduling app for content creators</small></span><span class="s"><span class="pill st-tf">TestFlight</span></span></a>
+      <a href="#portal"><span class="n">04</span><span class="t">CodeSync Client Portal<small>Project progress portal for clients</small></span><span class="s"><span class="pill st-live">Live</span></span></a>
+      <a href="#codesync"><span class="n">05</span><span class="t">CodeSync Systems<small>Studio website</small></span><span class="s"><span class="pill st-live">Live</span></span></a>
+      <a href="#evercom"><span class="n">06</span><span class="t">Evercom Engineering<small>Electrical contractor website</small></span><span class="s"><span class="pill st-live">Live</span></span></a>
+      <a href="#ecogranite"><span class="n">07</span><span class="t">Eco Granite<small>Quarry waste management company site</small></span><span class="s"><span class="pill st-live">Live</span></span></a>
+      <a href="#aismart"><span class="n">08</span><span class="t">AISmart Holidays<small>Travel agency site with package catalogue</small></span><span class="s"><span class="pill st-live">Live</span></span></a>
+      <a href="#erp"><span class="n">09</span><span class="t">ERP with AI assistant<small>Chat-driven ERP on a local LLM</small></span><span class="s"><span class="pill st-wip">In progress</span></span></a>
+      <a href="#footfallcam"><span class="n">10</span><span class="t">FootfallCam systems<small>Factory app, customer platform, AI ops</small></span><span class="s"><span class="pill st-int">In production</span></span></a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
 <section class="p app" id="edusync">
-  <div class="ph"><div><div class="kicker">Mobile app · CodeSync Systems · 2026</div><h2>EduSync Mobile</h2><p class="tag">A phone-first companion to the EduSync school platform. Students, parents and teachers see attendance, grades, exams, fees and messages from the same live data as the school's web dashboard.</p></div><div class="num">01</div></div>
+  <div class="ph"><div><div class="kicker">Mobile app · CodeSync Systems · 2026</div><h2>EduSync Mobile</h2><p class="tag">A phone-first companion to the EduSync school platform. Students, parents and teachers see attendance, grades, exams, fees and messages from the same live data as the school's web dashboard.</p><p class="status st-hold">Team prototype · on hold · not on the app stores</p></div><div class="num">01</div></div>
   <div class="meta"><div><h4>My role</h4><p>Co-founder, built the mobile app front to back</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">Expo SDK 57</span><span class="chip">React Native 0.86</span><span class="chip">expo-router</span><span class="chip">Pusher</span><span class="chip">Spring Boot API</span><span class="chip">Supabase Postgres</span><span class="chip">Jest</span></div></div><div><h4>Links</h4><p>Private repo · demo on request</p></div></div>
   <div class="shots"><div class="phone"><img src="img/edu-1.jpg" alt="Onboarding: attendance"></div><div class="phone"><img src="img/edu-2.jpg" alt="Onboarding: messaging"></div><div class="phone"><img src="img/edu-3.jpg" alt="Onboarding: everything in one place"></div><div class="phone"><img src="img/edu-4.jpg" alt="Sign in"></div></div>
   <ul class="hl"><li><b>Three apps in one codebase.</b> Student, parent and instructor experiences in separate route groups, each with its own navigation shell.</li><li><b>One source of truth.</b> Every screen reads the same backend and database as the web dashboard.</li><li><b>Built for school wifi.</b> 15-second request ceilings and de-duplicated token refresh that replays the original request.</li><li><b>Realtime and shippable.</b> Pusher live updates, plus a web demo packaged as a Windows .exe for presentations.</li></ul>
 </section>
 
 <section class="p" id="clinkies">
-  <div class="ph"><div><div class="kicker">Mobile app · iOS &amp; Android · 2025</div><h2>Clinkies</h2><p class="tag">A social app for meeting new people and turning online chats into real meetups: random chat matching, friends, voice and video calls, and hosted events with built-in cost splitting.</p></div><div class="num">02</div></div>
+  <div class="ph"><div><div class="kicker">Mobile app · iOS &amp; Android · 2025</div><h2>Clinkies</h2><p class="tag">A social app for meeting new people and turning online chats into real meetups: random chat matching, friends, voice and video calls, and hosted events with built-in cost splitting.</p><p class="status st-tf">iOS TestFlight · not on the App Store yet</p></div><div class="num">02</div></div>
   <div class="meta"><div><h4>My role</h4><p>Mobile developer, user app</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">React Native 0.76</span><span class="chip">Expo 52 · EAS</span><span class="chip">Redux Toolkit</span><span class="chip">Agora RTC</span><span class="chip">Firebase Messaging</span><span class="chip">Pusher</span><span class="chip">Laravel REST API</span></div></div><div><h4>Links</h4><p>Distributed via iOS TestFlight · demo on request</p></div></div>
   <div class="brand"><img src="img/clinkies-icon.png" alt="Clinkies app icon"><p>The user app has <b>38 screens</b> across onboarding, chat, calls, social feed, meetups and account security, backed by <b>9 API service modules</b>.</p></div>
   <div class="feat">
@@ -118,27 +131,72 @@ footer{padding:48px 0;color:var(--mute);font-size:14px}
   </div>
 </section>
 
+<section class="p" id="influensync">
+  <div class="ph"><div><div class="kicker">Mobile app · CodeSync Systems · 2026</div><h2>InfluenSync</h2><p class="tag">A scheduling app for content creators: plan shoots and posts on one calendar, spot clashes, find free slots, and track working hours.</p><p class="status st-tf">iOS TestFlight · App Store release planned for Malaysia &amp; Singapore</p></div><div class="num">03</div></div>
+  <div class="meta"><div><h4>My role</h4><p>Front-end lead; backend by a CodeSync partner</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">Expo</span><span class="chip">React Native</span><span class="chip">Supabase</span><span class="chip">Edge Functions</span><span class="chip">Row-level security</span><span class="chip">GitHub Actions</span></div></div><div><h4>Links</h4><p>Private repo · TestFlight invite on request</p></div></div>
+  <ul class="hl"><li><b>Clash-aware calendar.</b> Flags overlapping bookings and finds free slots across the week.</li><li><b>Hour tracking.</b> Logs working time with break reminders.</li><li><b>Content pipeline.</b> Moves each piece from idea to posted.</li><li><b>Safe by default.</b> Row-level security on every table, database tests, and CI/CD with staging on merge and production on approval.</li></ul>
+</section>
+
+<section class="p web" id="portal">
+  <div class="ph"><div><div class="kicker">Web platform · CodeSync Systems · 2026</div><h2>CodeSync Client Portal</h2><p class="tag">A progress portal where the studio's clients follow their projects: task board, phase timeline and review notes, updated by the team as work happens.</p><p class="status st-live">Live</p></div><div class="num">04</div></div>
+  <div class="meta"><div><h4>My role</h4><p>Designed and built the portal</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Row-level security</span></div></div><div><h4>Live site</h4><a class="live" href="https://portal.codesync.my">portal.codesync.my ↗</a></div></div>
+  <div class="shots"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>portal.codesync.my</span></div><img src="img/portal-hero.jpg" alt="CodeSync Client Portal sign-in page"></div><div class="phone"><img src="img/portal-m.jpg" alt="CodeSync Client Portal on mobile"></div></div>
+  <ul class="hl"><li><b>Kanban and Gantt.</b> Drag-and-drop board with custom columns, plus a phase timeline.</li><li><b>Meeting-ready.</b> Comments, an activity log and bi-weekly review notes generated from what changed.</li><li><b>Bookings inbox.</b> Turns website enquiries into confirmed calls, with editable email templates.</li><li><b>Access in the database.</b> Each client sees only their own project, enforced with row-level security.</li></ul>
+</section>
+
+<section class="p web" id="codesync">
+  <div class="ph"><div><div class="kicker">Company website · CodeSync Systems · 2026</div><h2>CodeSync Systems</h2><p class="tag">Marketing site for my software studio: services, process, work, pricing, FAQ, a contact form and intro-call booking.</p><p class="status st-live">Live</p></div><div class="num">05</div></div>
+  <div class="meta"><div><h4>My role</h4><p>Co-founder; designed and built the site</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Tailwind CSS</span><span class="chip">GSAP</span><span class="chip">PHP</span><span class="chip">CI/CD</span></div></div><div><h4>Live site</h4><a class="live" href="https://codesync.my">codesync.my ↗</a></div></div>
+  <div class="shots"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>codesync.my</span></div><img src="img/codesync-hero.jpg" alt="CodeSync Systems desktop home page"></div><div class="phone"><img src="img/codesync-m.jpg" alt="CodeSync Systems mobile home page"></div></div>
+  <ul class="hl"><li><b>Built to convert.</b> Clear services, pricing and a booking flow for intro calls.</li><li><b>Motion with restraint.</b> GSAP animations around a custom brand system.</li><li><b>SEO baseline.</b> Metadata, structured pages and fast loads.</li><li><b>Automatic deploys.</b> CI/CD ships every merge.</li></ul>
+</section>
+
 <section class="p web" id="evercom">
-  <div class="ph"><div><div class="kicker">Client website · 2025</div><h2>Evercom Engineering</h2><p class="tag">Company website for a Melaka electrical contractor with 30+ years in business, showcasing its services, project gallery and a protected enquiry form.</p></div><div class="num">03</div></div>
+  <div class="ph"><div><div class="kicker">Client website · 2025</div><h2>Evercom Engineering</h2><p class="tag">Company website for a Melaka electrical contractor with 30+ years in business, showcasing its services, project gallery and a protected enquiry form.</p><p class="status st-live">Live</p></div><div class="num">06</div></div>
   <div class="meta"><div><h4>My role</h4><p>Designed and built the site</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">PHP</span><span class="chip">HTML / CSS / JS</span><span class="chip">GSAP ScrollTrigger</span><span class="chip">Laravel API</span><span class="chip">PHPMailer</span><span class="chip">reCAPTCHA</span></div></div><div><h4>Live site</h4><a class="live" href="https://evercom.com.my">evercom.com.my ↗</a></div></div>
   <div class="shots"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>evercom.com.my</span></div><img src="img/evercom-hero.jpg" alt="Evercom desktop home page"></div><div class="phone"><img src="img/evercom-m.jpg" alt="Evercom mobile home page"></div></div>
   <ul class="hl"><li><b>Content from an API.</b> Services come from a Laravel back office, so the client updates them without code changes.</li><li><b>Motion with purpose.</b> GSAP ScrollTrigger section reveals and count-up figures.</li><li><b>Enquiries that arrive.</b> Contact form sent through PHPMailer and guarded by reCAPTCHA.</li><li><b>Responsive.</b> From a 1440 px desktop layout down to a single-column phone view.</li></ul>
 </section>
 
 <section class="p web" id="ecogranite">
-  <div class="ph"><div><div class="kicker">Client website · 2024</div><h2>Eco Granite</h2><p class="tag">Website for a Johor company that turns quarry waste into commercially useful products, covering its services, process, projects and consultation requests.</p></div><div class="num">04</div></div>
+  <div class="ph"><div><div class="kicker">Client website · 2024</div><h2>Eco Granite</h2><p class="tag">Website for a Johor company that turns quarry waste into commercially useful products, covering its services, process, projects and consultation requests.</p><p class="status st-live">Live</p></div><div class="num">07</div></div>
   <div class="meta"><div><h4>My role</h4><p>Designed and built the site</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">HTML / CSS / JS</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Swiper</span><span class="chip">PHPMailer</span><span class="chip">reCAPTCHA</span></div></div><div><h4>Live site</h4><a class="live" href="https://ecogranite.com.my">ecogranite.com.my ↗</a></div></div>
   <div class="shots"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>ecogranite.com.my</span></div><img src="img/ecogranite-hero.jpg" alt="Eco Granite desktop home page"></div><div class="phone"><img src="img/ecogranite-m.jpg" alt="Eco Granite mobile home page"></div></div>
   <ul class="hl"><li><b>Lead capture.</b> Consultation form stored in MySQL and emailed via PHPMailer.</li><li><b>Spam-protected.</b> Google reCAPTCHA on every submission.</li><li><b>Service detail pages.</b> Quarry waste management, mining and trading each get their own page.</li><li><b>Mobile-first navigation.</b> Collapsible menu and stacked service cards.</li></ul>
 </section>
 
 <section class="p web" id="aismart">
-  <div class="ph"><div><div class="kicker">Client website · 2024</div><h2>AISmart Holidays</h2><p class="tag">Travel agency website with a browsable catalogue of domestic and international tour packages, a blog and booking enquiries.</p></div><div class="num">05</div></div>
+  <div class="ph"><div><div class="kicker">Client website · 2024</div><h2>AISmart Holidays</h2><p class="tag">Travel agency website with a browsable catalogue of domestic and international tour packages, a blog and booking enquiries.</p><p class="status st-live">Live</p></div><div class="num">08</div></div>
   <div class="meta"><div><h4>My role</h4><p>Designed and built the site</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">HTML / CSS / JS</span><span class="chip">Swiper 11</span><span class="chip">jQuery</span><span class="chip">PHP</span><span class="chip">PHPMailer</span><span class="chip">reCAPTCHA</span></div></div><div><h4>Live site</h4><a class="live" href="https://aismartholidays.com">aismartholidays.com ↗</a></div></div>
   <div class="shots"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>aismartholidays.com</span></div><img src="img/aismart-hero.jpg" alt="AISmart Holidays desktop home page"></div><div class="phone"><img src="img/aismart-m.jpg" alt="AISmart Holidays mobile home page"></div></div>
   <ul class="hl"><li><b>Package catalogue.</b> Domestic and international trips with pricing and minimum group size.</li><li><b>Swipeable carousels.</b> Touch-friendly Swiper package sliders.</li><li><b>Booking enquiries.</b> Contact form via PHPMailer, protected by reCAPTCHA.</li><li><b>Content pages.</b> About, packages and a blog for destination guides.</li></ul>
 </section>
+
+<section class="p" id="erp">
+  <div class="ph"><div><div class="kicker">Business system · CodeSync Systems · 2026</div><h2>ERP with AI assistant</h2><p class="tag">An ERP where staff can ask a chatbot to do things, such as applying for leave, instead of filling in forms.</p><p class="status st-wip">In progress</p></div><div class="num">09</div></div>
+  <div class="meta"><div><h4>My role</h4><p>Designing and building the system</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">Node.js</span><span class="chip">Supabase</span><span class="chip">Llama 3.1 8B</span><span class="chip">Ollama</span><span class="chip">Tool calling</span></div></div><div><h4>Links</h4><p>Private · in development</p></div></div>
+  <ul class="hl"><li><b>Actions by chat.</b> Natural-language requests mapped to ERP actions through tool calling.</li><li><b>Runs locally.</b> Llama 3.1 on Ollama: no API cost, and company data stays on its own server.</li><li><b>Guard rails.</b> Validation and retry around the model's output, since local models call tools less reliably.</li><li><b>Modular.</b> Built so new modules, such as attendance and payroll, plug into the same assistant.</li></ul>
+</section>
+
+<section class="p" id="footfallcam">
+  <div class="ph"><div><div class="kicker">Professional work · FootfallCam · 2026</div><h2>FootfallCam systems</h2><p class="tag">As a software engineer at FootfallCam (people-counting and retail analytics), I worked across the factory line, the customer platform and internal tools. About 800 commits across 15 repositories in seven months.</p><p class="status st-int">Company systems · in production use</p></div><div class="num">10</div></div>
+  <div class="meta"><div><h4>My role</h4><p>Software Engineer, Apr – Nov 2026</p></div><div><h4>Stack</h4><div class="chips"><span class="chip">Electron</span><span class="chip">Node.js</span><span class="chip">C#</span><span class="chip">ASP.NET Core</span><span class="chip">Python</span><span class="chip">SQL Server</span><span class="chip">DevExtreme</span></div></div><div><h4>Links</h4><p>Company systems · private</p></div></div>
+  <div class="feat">
+    <div class="card"><h5>FootfallTools</h5><p>Electron factory app to commission, flash, test, calibrate, QC and label every device, with parallel multi-device testing and Data Matrix label printing over TSPL.</p></div>
+    <div class="card"><h5>Analytics Manager V9</h5><p>Customer platform for clients such as Kering, Watsons and Decathlon: 25+ features, faster pages, an Australia rollout, and French and Chinese localisation.</p></div>
+    <div class="card"><h5>AI model operations</h5><p>Workspaces for the AI model registry, training, conversion and bulk deployment, plus internal tools for incidents, forecasts and ticket routing.</p></div>
+  </div>
+</section>
+
+<section class="p" id="stores">
+  <div class="ph"><div><div class="kicker">Release status</div><h2>Apps not yet on the app stores</h2><p class="tag">These apps are built and tested on devices but are not published on the public App Store or Google Play yet.</p></div></div>
+  <table class="rel"><tr><th>App</th><th>Platform</th><th>Where it is now</th><th>Next step</th></tr>
+  <tr><td><b>InfluenSync</b></td><td>iOS</td><td>TestFlight beta</td><td>App Store release in Malaysia and Singapore</td></tr>
+  <tr><td><b>Clinkies</b></td><td>iOS &amp; Android</td><td>iOS TestFlight</td><td>Not yet scheduled</td></tr>
+  <tr><td><b>EduSync Mobile</b></td><td>iOS &amp; Android</td><td>Team prototype, demo build</td><td>On hold</td></tr>
+  </table>
+</section>
 </main>
-<footer class="wrap">© 2026 Ivan Lim · <a href="mailto:limzmivan@outlook.com">limzmivan@outlook.com</a></footer>
+<footer class="wrap">© 2026 Ivan Lim · <a href="mailto:ivanlimzm@outlook.com">ivanlimzm@outlook.com</a></footer>
 </body>
 </html>
